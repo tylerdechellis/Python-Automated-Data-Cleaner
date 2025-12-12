@@ -1,0 +1,6 @@
+TransactionID,Date,CustomerName,Amount,Region
+101,2023-01-01,John Doe,500.0,North
+102,2023-01-02,Jane Smith,600.0,South
+103,2023-01-03,Bob Brown,537.5,East
+104,2023-01-04,Alice Green,750.0,West
+105,2023-01-05,Charlie White,300.0,North
